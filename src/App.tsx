@@ -3358,8 +3358,16 @@ function Footer({ onNavigate, onSelectDept, onOpenBooking }: {
                 <span className="opacity-10">|</span>
                 <a href="#" className="hover:text-coral transition-colors">Sitemap</a>
              </div>
-             <p className="text-white/20">
-               Design & Develop By <span className="text-coral">♥</span> Bankura Tech
+             <p className="text-white/40">
+               Developed by{" "}
+               <a
+                 href="https://www.hintonevolution.com/"
+                 target="_blank"
+                 rel="noopener noreferrer"
+                 className="text-coral hover:text-white transition-colors underline underline-offset-4 decoration-coral/40 hover:decoration-white"
+               >
+                 Hinton Evolution Tech
+               </a>
              </p>
           </div>
         </div>
